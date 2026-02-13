@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import Counter from "./counter";
+import {Counter} from "./counter.js";
 
 const orderSchema = new mongoose.Schema({
   orderId: { type: String, unique: true },
@@ -78,5 +78,4 @@ orderSchema.pre("save", async function (next) {
   next();
 });
 
-const Order = mongoose.modal("Order", orderSchema);
-export default Order;
+export const Order = mongoose.model("Order", orderSchema);

@@ -1,4 +1,4 @@
-import Product from "../../models/Product";
+import Product from "../../models/Product.js";
 
 export const getProductByCategoryId = async (req, reply) => {
   const { categoryId } = req.params;

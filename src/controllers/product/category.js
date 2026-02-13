@@ -1,4 +1,4 @@
-import Category from "../../models/category";
+import Category from "../../models/category.js";
 
  export const garAllCategories = async (req, reply) => {
   try {

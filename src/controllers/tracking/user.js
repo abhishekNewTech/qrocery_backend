@@ -1,6 +1,6 @@
-import { Customer, DeliveryPartner } from "../../models/user";
+import { Customer, DeliveryPartner } from "../../models/user.js";
 
-export const updatedUser = async (req, reply) => {
+export const updateUser = async (req, reply) => {
   try {
     const { userId } = req.user;
     const updateData = req.body;
